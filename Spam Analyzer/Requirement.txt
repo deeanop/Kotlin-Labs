@@ -1,0 +1,29 @@
+Problem 1 – Suspicious Message Analyzer
+
+Difficulty: Medium
+
+A communication platform wants to identify messages that may contain spam.
+
+You have a list of messages and must build an analyzer that:
+
+    Removes leading and trailing whitespace from each message.
+
+    Counts the words in each message.
+
+    Identifies messages containing more than 3 exclamation marks.
+
+    Converts messages to lowercase to make comparison easier.
+
+    Identifies messages containing specific banned words.
+
+Additional requirement:
+
+Calculate a spam score:
+
+    +2 points for each banned word.
+
+    +1 point if the message contains more than 3 exclamation marks.
+
+    +1 point if the message contains more than 5 words.
+
+A message is considered spam if it scores at least 3 points.
